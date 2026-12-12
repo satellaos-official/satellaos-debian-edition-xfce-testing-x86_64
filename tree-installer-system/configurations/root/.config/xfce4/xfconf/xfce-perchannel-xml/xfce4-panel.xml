@@ -69,7 +69,7 @@
         <property name="never-confirm-history-clear" type="bool" value="false"/>
       </property>
     </property>
-    <property name="plugin-1" type="string" value="satella-shelf-plugin"/>
-    <property name="plugin-2" type="string" value="satella-appmenu"/>
+    <property name="plugin-1" type="string" value="saaphire-shelf-plugin"/>
+    <property name="plugin-2" type="string" value="saphire-appmenu"/>
   </property>
 </channel>
