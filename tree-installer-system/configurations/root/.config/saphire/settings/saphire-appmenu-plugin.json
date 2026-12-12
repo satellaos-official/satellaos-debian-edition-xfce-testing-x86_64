@@ -62,7 +62,7 @@
           "onboard.desktop",
           "org.xfce.mousepad.desktop",
           "galculator.desktop",
-          "satella-system-info.desktop"
+          "saphire-system-info.desktop"
         ],
         "hover-switch": false,
         "item-icon-size": 32,
