@@ -3,6 +3,9 @@ echo "Installing XFCE and Other Packages"
 sudo apt install --no-install-recommends -y \
   alsa-utils \
   bc \
+  bluetooth \
+  bluez \
+  blueman \
   curl \
   dbus-x11 \
   engrampa \
